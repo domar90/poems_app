@@ -6,6 +6,9 @@ import {
   Scripts,
   ScrollRestoration,
 } from "react-router";
+import { Link } from "react-router-dom";
+import { Provider } from "react-redux";
+import { store } from "./store/store";
 
 import type { Route } from "./+types/root";
 import "./app.css";
@@ -42,7 +45,26 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  return <Outlet />;
+  return (
+  
+   <>
+      
+
+       <Provider store={store}>
+          <nav className="menu">
+          <Link to="/">Home</Link>
+          {" | "}
+          <Link to="/About">About</Link>
+          </nav>
+
+        <Outlet />
+      </Provider>
+    </>
+
+
+);
+
+
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {

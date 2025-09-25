@@ -1,13 +1,20 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import React from "react";
+import { Link } from "react-router-dom";
+import BuscadorPoemas from "~/components/BuscadorPoemas";
 
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
+const Home = () => {
+  return(
+    <div className="poem">
+      <h1 className="title">Bienvenidos al Home</h1>
+      
+      <br />
+
+      <BuscadorPoemas />
+      
+      <br />
+
+    </div>
+  )
 }
 
-export default function Home() {
-  return <Welcome />;
-}
+export default Home;

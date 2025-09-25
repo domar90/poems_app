@@ -1,15 +1,27 @@
 @import "tailwindcss";
 
-@theme {
+:root {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
 html,
 body {
-  @apply bg-white dark:bg-gray-950;
+  background-color: #aaf2e4;
 
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
+    background-color: #0f172a;
   }
+}
+
+.menu{
+  background-color: #31d5de;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.poem {
+  
+  text-align: center;
 }
